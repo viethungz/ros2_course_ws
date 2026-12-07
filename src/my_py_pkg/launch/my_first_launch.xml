@@ -1,0 +1,10 @@
+<launch>
+    <!-- Start the robot news station -->
+    <node pkg="my_py_pkg" exec="robot_news_station" name="robot_news_station">
+        <param name="robot_name" value="R2D2" />
+    </node>
+    <!-- Start the smartphone subscriber -->
+    <node pkg="my_py_pkg" exec="number" name="number" />
+    <node pkg="my_py_pkg" exec="count" name="count" />
+    <node pkg="my_py_pkg" exec="smartphone" name="smartphone" />
+</launch>
